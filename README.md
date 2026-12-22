@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Muhammad Baryal 👋
 
-<!--
-**Mbaryal/Mbaryal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master's student in Mechanical and Mechatronics Engineering at the
+University of Waterloo, with a BS in Computer Science. My goal is to become
+an industrial automation engineer.
 
-Here are some ideas to get you started:
+## What I work on
+- Embedded firmware and device communication
+- IoT systems (BLE, LoRa, LTE)
+- Electronics and PCB design with KiCad
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools and technologies
+STM32 · BLE · LoRaWAN · KiCad · Azure Logic Apps
+
+## Currently
+Studying at Waterloo and building my skills in industrial automation.
