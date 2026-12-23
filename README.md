@@ -10,7 +10,7 @@ an industrial automation engineer.
 - Electronics and PCB design with KiCad
 
 ## Tools and technologies
-STM32 · BLE · LoRaWAN · KiCad · Azure Logic Apps
+Embedded C/C++ · STM32 · BLE · LoRaWAN · KiCad · Azure Logic Apps
 
 ## Currently
 Studying at Waterloo and building my skills in industrial automation.
